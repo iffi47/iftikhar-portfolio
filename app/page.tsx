@@ -1,127 +1,168 @@
 const LINKEDIN_URL =
-  "https://pk.linkedin.com/in/iftikhar-ahmad-programmer";
+  "https://www.linkedin.com/in/iftikhar-ahmad-programmer/";
 const GITHUB_URL = "https://github.com/iffi47";
 const EMAIL = "iftikharlion958@gmail.com";
 
 const projects = [
   {
     number: "01",
-    type: "Enterprise InsurTech",
-    title: "Jubilee Insurance Agent Portal",
+    type: "E-Commerce · 2026",
+    title: "Lumora",
     summary:
-      "A multi-country operations platform that brings acquisition, renewals, targets, meetings, and policy workflows into one responsive Vue 3 experience.",
+      "A React-based e-commerce Single Page Application with modular components, centralised state, and persistent client-side data.",
     contribution:
-      "Built modular, stage-based journeys for Health, Life, and Pension products; translated complex regional rules into reusable forms; and made role hierarchies clear from agent to head office.",
+      "Built the application with React, Redux, React Router 6, Firebase, Sass/SCSS, and Styled Components. Structured asynchronous workflows with Redux Thunk and Redux Saga, reusable selectors, and Redux Persist.",
     highlights: [
-      "Schema-driven forms and multi-step quotation flows",
-      "RBAC across agent, unit, agency, region, and head office",
-      "PDF previews, signature capture, pagination, and caching",
-      "Kenya, Tanzania, and Uganda product workflows",
+      "Modular, reusable React components",
+      "Centralised Redux state and reusable selectors",
+      "Asynchronous workflows with Redux Thunk and Saga",
+      "Persistent client-side state with Redux Persist",
     ],
-    stack: ["Vue 3", "Pinia", "Vue Router", "Axios", "Chart.js"],
-    href: "https://jforce.jubileeinsurance.com/login",
+    stack: ["React.js", "Redux", "React Router 6", "Firebase", "Sass / SCSS", "Styled Components"],
+    href: "https://lumora-iftikhar2.vercel.app/",
   },
   {
     number: "02",
-    type: "Programmatic DOOH",
-    title: "SIMI Digital Platform",
+    type: "InsurTech · Apr 2024 – Jul 2026",
+    title: "Jubilee Insurance – Agent Portal",
     summary:
-      "A CMS and analytics platform for managing digital-out-of-home screens, advertising inventory, campaign delivery, and performance reporting.",
+      "An enterprise Agent Portal supporting Health, Life, and Pension insurance operations across multiple regions and product lines.",
     contribution:
-      "Developed the Vue 2 SPA, device-management workflows, analytics views, and access controls while integrating Vistar and Hivestack into a consistent operator experience.",
+      "Developed a scalable Vue 3 frontend with reusable components, composables, modular architecture, Pinia state management, and RESTful API integration.",
     highlights: [
-      "Vistar and Hivestack advertising integrations",
-      "Real-time and historical Chart.js dashboards",
-      "Auth0 authentication and multi-role RBAC",
-      "Reusable Vuex modules and Axios service layer",
+      "Customer onboarding and policy application workflows",
+      "Health and Pension policy renewal journeys",
+      "Agent and regional target-management dashboards",
+      "Meeting, calendar, and activity-tracking interfaces",
     ],
-    stack: ["Vue 2", "Vuex", "Auth0", "Chart.js", "BootstrapVue"],
-    href: "https://connect.simiconnect.com/",
+    stack: ["Vue 3", "Pinia", "JavaScript ES6+", "REST APIs"],
+    href: "https://jforce.jubileeinsurance.com/login",
   },
   {
     number: "03",
-    type: "Operations & Delivery",
+    type: "Learning Platform · 2023 – 2024",
+    title: "Techni-K Learning Management System",
+    summary:
+      "A food-industry learning platform supporting digital training workflows through a consistent, responsive web experience.",
+    contribution:
+      "Developed web frontend features at Satus Systems using React.js and SCSS, translating UI designs, mockups, and product requirements into maintainable components.",
+    highlights: [
+      "Reusable React components and responsive layouts",
+      "UI designs translated into consistent interfaces",
+      "Component-based architecture and clean structure",
+      "Frontend features supporting digital training",
+    ],
+    stack: ["React.js", "JavaScript", "SCSS", "Responsive UI"],
+    href: "https://techni-k.co.uk/",
+  },
+  {
+    number: "04",
+    type: "Programmatic DOOH · May 2023 – Apr 2024",
+    title: "Simi Digital Platform",
+    summary:
+      "A CMS-based Digital Advertising SPA supporting programmatic Digital Out-of-Home advertising, screen management, and analytics.",
+    contribution:
+      "Built Vue 2 frontend modules and API-driven workflows with Vuex, Vue Router, BootstrapVue, and Axios. Improved performance through lazy loading, code splitting, and caching.",
+    highlights: [
+      "Vistar and Hivestack DOOH integrations",
+      "Chart.js analytics dashboards and reporting",
+      "Auth0 authentication and role-based access control",
+      "Reusable UI components and state-management workflows",
+    ],
+    stack: ["Vue 2", "Vuex", "Auth0", "Chart.js", "BootstrapVue", "REST APIs"],
+    href: "https://connect.simiconnect.com/",
+  },
+  {
+    number: "05",
+    type: "Delivery Management · May 2020 – Mar 2021",
     title: "Do Buy Admin Panel",
     summary:
-      "A delivery-management system that helps businesses digitise day-to-day operations and coordinate order fulfilment from a focused admin experience.",
+      "An enterprise delivery-management system built with reusable Vue.js components, responsive layouts, and modular frontend architecture.",
     contribution:
-      "Created reusable Vue components, routing and state flows, collaborated closely with UI/UX, and improved application performance through caching and careful refactoring.",
+      "Developed typed Vue and Vuetify interfaces, integrated RESTful APIs, and managed asynchronous application data with Vuex. Collaborated with UI/UX designers on cross-browser-compatible layouts.",
     highlights: [
-      "Responsive operational dashboards",
-      "Reusable component architecture",
-      "Typed front-end development",
-      "Delivered in biweekly Agile sprints",
+      "Reusable components and maintainable frontend modules",
+      "TypeScript and Vuetify application development",
+      "REST API integration and asynchronous data flows",
+      "Refactoring, lazy loading, and caching strategies",
     ],
-    stack: ["Vue.js", "TypeScript", "Vuetify", "Vuex"],
+    stack: ["Vue.js", "TypeScript", "Vuetify", "Vuex", "REST APIs"],
     href: "https://nitroxis.com/project/dobuy-pk/",
   },
 ];
 
 const experience = [
   {
-    period: "2024 — 2026",
+    period: "Apr 2024 – Jul 2026",
     company: "Ozoned Digital · InsurTech",
-    role: "Vue.js Developer",
+    role: "Frontend Engineer",
     detail:
-      "Owned critical Agent Portal modules for multinational insurance operations. Contract completed; available for immediate opportunities.",
+      "Developed a Vue 3 Agent Portal with Pinia and REST APIs for multi-region insurance operations. Built acquisition, policy renewal, target management, and meeting/calendar modules with reusable components and composables. Applied SOLID principles and worked with product, design, QA, and backend teams in Agile/Scrum.",
   },
   {
-    period: "2023 — 2024",
+    period: "May 2023 – Apr 2024",
     company: "Satus Systems",
-    role: "Software Engineer",
+    role: "Frontend Engineer",
     detail:
-      "Built programmatic advertising workflows, dashboards, authentication, and role-based access for a Vue 2 digital signage platform.",
+      "Built Vue 2 digital advertising workflows with Vistar/Hivestack integrations, Auth0-based RBAC, and Chart.js reporting. Developed React.js and SCSS frontend features for Techni-K LMS. Improved performance through lazy loading, code splitting, and caching.",
   },
   {
-    period: "2020 — 2021",
-    company: "Nitroxic, Inc.",
-    role: "Web Application Developer",
+    period: "May 2020 – Jun 2021",
+    company: "Nitroxic, Inc",
+    role: "Frontend Engineer",
     detail:
-      "Developed typed Vue and Vuetify applications, reusable UI components, routing, state management, and performance improvements.",
+      "Developed enterprise delivery-management interfaces using Vue.js, TypeScript, Vuex, and Vuetify. Built reusable components, integrated REST APIs, and optimised performance through refactoring, lazy loading, and caching. Collaborated on responsive, cross-browser layouts, sprint planning, and code reviews.",
   },
 ];
 
 const capabilities = [
   {
     title: "Product engineering",
-    text: "I turn complex business workflows into clear, maintainable interfaces—especially data-heavy portals, dashboards, and multi-step forms.",
+    text: "I build maintainable SPAs, secure user workflows, dashboards, and business-critical frontend modules with reusable components and responsive interfaces.",
   },
   {
-    title: "Vue architecture",
-    text: "Vue 2 and Vue 3, Composition API, Pinia, Vuex, Vue Router, reusable component systems, API service layers, and modular application structure.",
+    title: "React and Vue architecture",
+    text: "React Hooks, React Router, Redux Toolkit, Thunk/Saga, and Firebase alongside Vue 2/3, Composition API, Pinia, Vuex, and Vue Router. Modular architecture keeps applications maintainable as they grow.",
   },
   {
     title: "Reliable delivery",
-    text: "REST integration, validation, RBAC, performance optimisation, Git workflows, Agile collaboration, and close work with backend, QA, design, and product.",
+    text: "REST APIs, authentication, RBAC, accessibility, and performance optimisation, supported by Jest, React Testing Library, code reviews, SOLID principles, and Agile collaboration with product, design, QA, and backend teams.",
   },
 ];
 
-const primarySkills = [
-  "Vue.js 2 / 3",
-  "JavaScript ES6+",
-  "TypeScript",
-  "Pinia",
-  "Vuex",
-  "Vue Router",
-  "Nuxt.js",
-  "REST APIs",
-  "HTML5",
-  "CSS / SCSS",
-  "Tailwind CSS",
-  "Bootstrap",
-];
-
-const supportingSkills = [
-  "React",
-  "Next.js",
-  "Node.js",
-  "Express.js",
-  "Vitest / Jest",
-  "Cypress / Playwright",
-  "Auth0",
-  "Chart.js",
-  "Docker",
-  "Git / GitHub",
+const skillGroups = [
+  {
+    title: "Frontend frameworks & libraries",
+    skills: ["React.js", "Vue.js 2 / 3", "Next.js", "React Router", "Vue Router", "Vuetify", "BootstrapVue", "Chart.js"],
+  },
+  {
+    title: "State management",
+    skills: ["Redux", "Redux Toolkit", "Redux Thunk", "Redux Saga", "Redux Persist", "Pinia", "Vuex"],
+  },
+  {
+    title: "Languages & styling",
+    skills: ["JavaScript ES6+", "TypeScript", "HTML5", "CSS3", "Sass / SCSS", "Styled Components"],
+  },
+  {
+    title: "React & Vue ecosystems",
+    skills: ["React Hooks", "Composition API", "Component-Based Architecture", "Reusable Components", "Routing & State Management", "Firebase Integration"],
+  },
+  {
+    title: "Frontend engineering",
+    skills: ["SPA Development", "Responsive Design", "REST API Integration", "Authentication & RBAC", "Performance Optimisation", "Lazy Loading & Code Splitting", "Cross-Browser Compatibility", "Accessibility"],
+  },
+  {
+    title: "Testing & quality",
+    skills: ["Jest", "React Testing Library", "ESLint", "Code Reviews", "Clean Code"],
+  },
+  {
+    title: "Tools & platforms",
+    skills: ["Git / GitHub", "Vite", "Webpack", "Axios", "Postman", "Firebase", "Auth0", "Docker", "CI/CD", "Vercel"],
+  },
+  {
+    title: "Engineering practices",
+    skills: ["Agile / Scrum", "SOLID Principles", "Modular Architecture", "Reusable Component Design"],
+  },
 ];
 
 export default function Home() {
@@ -139,7 +180,8 @@ export default function Home() {
         <nav className="site-nav" aria-label="Primary navigation">
           <a href="#work">Work</a>
           <a href="#experience">Experience</a>
-          <a href="#about">About</a>
+          <a href="#about">Profile</a>
+          <a href="#skills">Skills</a>
         </nav>
 
         <a className="header-cta" href={`mailto:${EMAIL}`}>
@@ -154,15 +196,17 @@ export default function Home() {
             Available immediately · Remote or Lahore
           </div>
 
-          <p className="kicker">Vue.js specialist · Product-minded engineer</p>
+          <p className="kicker">React.js & Vue.js · JavaScript & TypeScript</p>
           <h1>
             I build frontends that make{" "}
             <span className="accent-text">complex work feel simple.</span>
           </h1>
           <p className="hero-intro">
-            Frontend Engineer with 4+ years of experience building secure,
-            API-driven SaaS, InsurTech, and digital advertising products with
-            Vue.js, JavaScript, and TypeScript.
+            Frontend Engineer with 4+ years of experience developing scalable,
+            API-driven web applications and enterprise platforms using React.js,
+            Vue.js, JavaScript (ES6+), and TypeScript. I build reusable component
+            systems, secure workflows, and responsive interfaces with a focus on
+            maintainability and frontend performance.
           </p>
 
           <div className="hero-actions">
@@ -185,12 +229,12 @@ export default function Home() {
               <dd>Years in frontend</dd>
             </div>
             <div>
-              <dt>3</dt>
-              <dd>Product domains</dd>
+              <dt>5</dt>
+              <dd>Selected projects</dd>
             </div>
             <div>
-              <dt>3</dt>
-              <dd>Countries supported</dd>
+              <dt>2</dt>
+              <dd>Core frameworks</dd>
             </div>
           </dl>
         </div>
@@ -311,8 +355,8 @@ export default function Home() {
             <h2>A career built around useful products.</h2>
           </div>
           <p>
-            From delivery operations to programmatic advertising and
-            multinational insurance.
+            Frontend engineering across insurance, digital advertising, learning
+            platforms, and enterprise delivery operations in Lahore, Pakistan.
           </p>
         </div>
 
@@ -332,15 +376,17 @@ export default function Home() {
 
       <section className="section about-section" id="about">
         <div className="about-lead">
-          <p className="section-label">How I work</p>
+          <p className="section-label">Profile</p>
           <h2>
             I care about the whole journey—from requirement to reliable release.
           </h2>
           <p>
-            I combine strong Vue.js experience with a practical understanding
-            of product rules, API behaviour, accessibility, performance, and
-            team delivery. I’m also actively expanding my React and Next.js
-            toolkit.
+            I bring professional React and Vue.js experience to component-based
+            applications, REST API integration, authentication, and frontend
+            performance optimisation. My React toolkit includes Hooks, React
+            Router, Redux Toolkit, Thunk/Saga, Firebase, Next.js, and testing.
+            I work closely with product, design, QA, and backend teams to deliver
+            maintainable interfaces in Agile environments.
           </p>
         </div>
 
@@ -357,29 +403,23 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="section skills-section">
+      <section className="section skills-section" id="skills">
         <div className="skills-heading">
           <p className="section-label">Technical toolkit</p>
-          <h2>Deep in Vue. Broad across modern frontend.</h2>
+          <h2>React and Vue. Built on frontend fundamentals.</h2>
         </div>
 
         <div className="skills-grid">
-          <div>
-            <h3>Core strengths</h3>
-            <ul>
-              {primarySkills.map((skill) => (
-                <li key={skill}>{skill}</li>
-              ))}
-            </ul>
-          </div>
-          <div>
-            <h3>Supporting toolkit</h3>
-            <ul>
-              {supportingSkills.map((skill) => (
-                <li key={skill}>{skill}</li>
-              ))}
-            </ul>
-          </div>
+          {skillGroups.map((group) => (
+            <div key={group.title}>
+              <h3>{group.title}</h3>
+              <ul>
+                {group.skills.map((skill) => (
+                  <li key={skill}>{skill}</li>
+                ))}
+              </ul>
+            </div>
+          ))}
         </div>
       </section>
 
@@ -393,6 +433,12 @@ export default function Home() {
         <div className="certification-card">
           <p className="section-label">Selected certifications</p>
           <ul>
+            <li>
+              <span>2026</span> React – The Complete Guide (incl. Next.js, Redux) · Udemy
+            </li>
+            <li>
+              <span>2026</span> JavaScript (Basic) Certificate · HackerRank
+            </li>
             <li>
               <span>2025</span> JavaScript: Scope and Closures
             </li>
@@ -411,7 +457,7 @@ export default function Home() {
 
       <section className="contact-section" id="contact">
         <p className="section-label">Let’s build something useful</p>
-        <h2>Need a frontend engineer who can own complex Vue.js work?</h2>
+        <h2>Need a frontend engineer for React or Vue.js products?</h2>
         <p>
           I’m available immediately for frontend roles, product teams, and
           focused contract work—remote or in Lahore.

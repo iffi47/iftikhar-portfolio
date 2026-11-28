@@ -13,12 +13,13 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Iftikhar Ahmad | Frontend Engineer & Vue.js Specialist",
+  title: "Iftikhar Ahmad | Frontend Engineer | React.js & Vue.js",
   description:
-    "Portfolio of Iftikhar Ahmad, a Frontend Engineer with 4+ years of experience building Vue.js, SaaS, InsurTech, and digital advertising products.",
+    "Portfolio of Iftikhar Ahmad, a Frontend Engineer with 4+ years of experience building scalable React.js and Vue.js applications, enterprise platforms, and responsive user interfaces.",
   keywords: [
     "Iftikhar Ahmad",
     "Frontend Engineer",
+    "React.js Developer",
     "Vue.js Developer",
     "Vue 3",
     "TypeScript",
@@ -29,7 +30,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Iftikhar Ahmad | Frontend Engineer",
     description:
-      "Vue.js specialist building secure, scalable, API-driven product experiences.",
+      "React.js and Vue.js engineer building secure, scalable, API-driven product experiences.",
     type: "website",
   },
   icons: {
