@@ -1,5 +1,7 @@
-const LINKEDIN_URL =
-  "https://www.linkedin.com/in/iftikhar-ahmad-programmer/";
+import Image from "next/image";
+import PortfolioMotion from "./portfolio-motion";
+
+const LINKEDIN_URL = "https://www.linkedin.com/in/iftikhar-ahmad-programmer/";
 const GITHUB_URL = "https://github.com/iffi47";
 const EMAIL = "iftikharlion958@gmail.com";
 
@@ -18,7 +20,14 @@ const projects = [
       "Asynchronous workflows with Redux Thunk and Saga",
       "Persistent client-side state with Redux Persist",
     ],
-    stack: ["React.js", "Redux", "React Router 6", "Firebase", "Sass / SCSS", "Styled Components"],
+    stack: [
+      "React.js",
+      "Redux",
+      "React Router 6",
+      "Firebase",
+      "Sass / SCSS",
+      "Styled Components",
+    ],
     href: "https://lumora-iftikhar2.vercel.app/",
   },
   {
@@ -133,371 +142,495 @@ const capabilities = [
 const skillGroups = [
   {
     title: "Frontend frameworks & libraries",
-    skills: ["React.js", "Vue.js 2 / 3", "Next.js", "React Router", "Vue Router", "Vuetify", "BootstrapVue", "Chart.js"],
+    skills: [
+      "React.js",
+      "Vue.js 2 / 3",
+      "Next.js",
+      "React Router",
+      "Vue Router",
+      "Vuetify",
+      "BootstrapVue",
+      "Chart.js",
+    ],
   },
   {
     title: "State management",
-    skills: ["Redux", "Redux Toolkit", "Redux Thunk", "Redux Saga", "Redux Persist", "Pinia", "Vuex"],
+    skills: [
+      "Redux",
+      "Redux Toolkit",
+      "Redux Thunk",
+      "Redux Saga",
+      "Redux Persist",
+      "Pinia",
+      "Vuex",
+    ],
   },
   {
     title: "Languages & styling",
-    skills: ["JavaScript ES6+", "TypeScript", "HTML5", "CSS3", "Sass / SCSS", "Styled Components"],
+    skills: [
+      "JavaScript ES6+",
+      "TypeScript",
+      "HTML5",
+      "CSS3",
+      "Sass / SCSS",
+      "Styled Components",
+    ],
   },
   {
     title: "React & Vue ecosystems",
-    skills: ["React Hooks", "Composition API", "Component-Based Architecture", "Reusable Components", "Routing & State Management", "Firebase Integration"],
+    skills: [
+      "React Hooks",
+      "Composition API",
+      "Component-Based Architecture",
+      "Reusable Components",
+      "Routing & State Management",
+      "Firebase Integration",
+    ],
   },
   {
     title: "Frontend engineering",
-    skills: ["SPA Development", "Responsive Design", "REST API Integration", "Authentication & RBAC", "Performance Optimisation", "Lazy Loading & Code Splitting", "Cross-Browser Compatibility", "Accessibility"],
+    skills: [
+      "SPA Development",
+      "Responsive Design",
+      "REST API Integration",
+      "Authentication & RBAC",
+      "Performance Optimisation",
+      "Lazy Loading & Code Splitting",
+      "Cross-Browser Compatibility",
+      "Accessibility",
+    ],
   },
   {
     title: "Testing & quality",
-    skills: ["Jest", "React Testing Library", "ESLint", "Code Reviews", "Clean Code"],
+    skills: [
+      "Jest",
+      "React Testing Library",
+      "ESLint",
+      "Code Reviews",
+      "Clean Code",
+    ],
   },
   {
     title: "Tools & platforms",
-    skills: ["Git / GitHub", "Vite", "Webpack", "Axios", "Postman", "Firebase", "Auth0", "Docker", "CI/CD", "Vercel"],
+    skills: [
+      "Git / GitHub",
+      "Vite",
+      "Webpack",
+      "Axios",
+      "Postman",
+      "Firebase",
+      "Auth0",
+      "Docker",
+      "CI/CD",
+      "Vercel",
+    ],
   },
   {
     title: "Engineering practices",
-    skills: ["Agile / Scrum", "SOLID Principles", "Modular Architecture", "Reusable Component Design"],
+    skills: [
+      "Agile / Scrum",
+      "SOLID Principles",
+      "Modular Architecture",
+      "Reusable Component Design",
+    ],
   },
 ];
 
+function Star({ className = "" }: { className?: string }) {
+  return (
+    <svg
+      className={className}
+      width="48"
+      height="48"
+      viewBox="0 0 40 40"
+      fill="currentColor"
+      aria-hidden="true"
+    >
+      <path d="M30 20H20V30L20 40H10L0 30L10 20H0V0H10L20 10V0H30V20ZM20 10V20H10L20 10ZM30 20H40V40H30L20 30L30 20Z" />
+    </svg>
+  );
+}
+
 export default function Home() {
   return (
-    <main>
+    <PortfolioMotion>
+      <a className="skip-link" href="#main">
+        Skip to content
+      </a>
       <header className="site-header">
         <a className="brand" href="#top" aria-label="Iftikhar Ahmad, home">
-          <span className="brand-mark">IA</span>
-          <span className="brand-copy">
-            <strong>Iftikhar Ahmad</strong>
-            <span>Frontend Engineer</span>
+          <Star />
+          <span>
+            Iftikhar<span className="brand-dot">.</span>
           </span>
         </a>
-
         <nav className="site-nav" aria-label="Primary navigation">
-          <a href="#work">Work</a>
-          <a href="#experience">Experience</a>
           <a href="#about">Profile</a>
+          <a href="#work">Projects</a>
+          <a href="#experience">Experience</a>
           <a href="#skills">Skills</a>
         </nav>
-
         <a className="header-cta" href={`mailto:${EMAIL}`}>
-          Start a conversation <span aria-hidden="true">↗︎</span>
+          Let’s talk
         </a>
       </header>
-
-      <section className="hero" id="top">
-        <div className="hero-copy">
-          <div className="availability">
-            <span className="availability-dot" aria-hidden="true" />
-            Available immediately · Remote or Lahore
+      <main id="main">
+        <section className="hero" id="top">
+          <div className="hero-artwork" aria-hidden="true" data-parallax>
+            <Image
+              src="/images/hero-artwork.webp"
+              alt=""
+              fill
+              priority
+              sizes="(max-width: 760px) 100vw, 65vw"
+            />
           </div>
-
-          <p className="kicker">React.js & Vue.js · JavaScript & TypeScript</p>
-          <h1>
-            I build frontends that make{" "}
-            <span className="accent-text">complex work feel simple.</span>
-          </h1>
-          <p className="hero-intro">
-            Frontend Engineer with 4+ years of experience developing scalable,
-            API-driven web applications and enterprise platforms using React.js,
-            Vue.js, JavaScript (ES6+), and TypeScript. I build reusable component
-            systems, secure workflows, and responsive interfaces with a focus on
-            maintainability and frontend performance.
-          </p>
-
-          <div className="hero-actions">
-            <a className="button button-primary" href="#work">
-              Explore selected work <span aria-hidden="true">↓</span>
-            </a>
+          <div className="hero-topline">
+            <span>Independent frontend engineer</span>
+            <span>Lahore, Pakistan</span>
+          </div>
+          <div className="hero-layout">
+            <div className="hero-side" data-hero-reveal>
+              <Star />
+              <p>
+                Thoughtful interfaces.
+                <br />
+                Scalable architecture.
+                <br />
+                Products that work.
+              </p>
+              <a className="contact-badge" href={`mailto:${EMAIL}`}>
+                <span>
+                  Let’s build
+                  <br />
+                  something.
+                </span>
+              </a>
+            </div>
+            <div className="hero-copy">
+              <p className="kicker" data-hero-reveal>
+                Iftikhar Ahmad · React.js & Vue.js
+              </p>
+              <h1 data-hero-reveal>
+                Turning complex
+                <br />
+                ideas into
+                <br />
+                <em>simple experiences.</em>
+              </h1>
+              <p className="hero-intro" data-hero-reveal>
+                Frontend Engineer with 4+ years of experience building scalable,
+                API-driven applications with React.js, Vue.js, JavaScript, and
+                TypeScript.
+              </p>
+              <div className="hero-actions" data-hero-reveal>
+                <a className="button button-light" href="#work">
+                  Explore my work
+                </a>
+                <a className="button button-outline" href={`mailto:${EMAIL}`}>
+                  Get in touch
+                </a>
+              </div>
+            </div>
+          </div>
+          <div className="hero-bottom">
+            <span>Available immediately · Remote or Lahore</span>
+            <a href="#about">Scroll to explore</a>
+          </div>
+        </section>
+        <section className="section about-section" id="about">
+          <div className="section-eyebrow" data-reveal>
+            <Star />
+            <span>A little about me</span>
+          </div>
+          <h2 className="about-statement" data-reveal>
+            I build thoughtful digital experiences, bringing together{" "}
+            <span>clean code, clear interfaces, and reliable performance.</span>
+          </h2>
+          <div className="about-bottom">
+            <p data-reveal>
+              From enterprise insurance to e-commerce, advertising, and learning
+              platforms. I turn complex requirements into maintainable products
+              with React and Vue, working closely with product, design, QA, and
+              backend teams.
+            </p>
+            <dl className="metrics" data-reveal>
+              <div>
+                <dt>4+</dt>
+                <dd>Years of experience</dd>
+              </div>
+              <div>
+                <dt>5</dt>
+                <dd>Selected projects</dd>
+              </div>
+              <div>
+                <dt>2</dt>
+                <dd>Core frameworks</dd>
+              </div>
+            </dl>
+          </div>
+        </section>
+        <div className="expertise-strip" aria-label="Frontend specialities">
+          <span>React.js</span>
+          <Star />
+          <span>Vue.js</span>
+          <Star />
+          <span>TypeScript</span>
+          <Star />
+          <span>Frontend engineering</span>
+          <Star />
+        </div>
+        <section className="section capabilities-section">
+          <div className="section-heading" data-reveal>
+            <p className="section-label">What I bring</p>
+            <h2>
+              Good interfaces.
+              <br />
+              Strong foundations.
+            </h2>
+          </div>
+          <div className="capability-list">
+            {capabilities.map((item) => (
+              <article data-reveal key={item.title}>
+                <h3>{item.title}</h3>
+                <p>{item.text}</p>
+              </article>
+            ))}
+          </div>
+        </section>
+        <section className="section work-section" id="work">
+          <div className="work-heading">
+            <Star className="orange" />
+            <p className="section-label">Selected projects</p>
+            <h2>
+              Real products.
+              <br />
+              <span>Meaningful work.</span>
+            </h2>
+            <p>
+              A selection of React and Vue applications, built around business
+              needs and the people using them.
+            </p>
             <a
-              className="button button-secondary"
-              href={LINKEDIN_URL}
+              className="button button-dark"
+              href={GITHUB_URL}
               target="_blank"
               rel="noreferrer"
             >
-              LinkedIn <span aria-hidden="true">↗︎</span>
+              Explore GitHub
             </a>
           </div>
-
-          <dl className="hero-metrics">
-            <div>
-              <dt>4+</dt>
-              <dd>Years in frontend</dd>
-            </div>
-            <div>
-              <dt>5</dt>
-              <dd>Selected projects</dd>
-            </div>
-            <div>
-              <dt>2</dt>
-              <dd>Core frameworks</dd>
-            </div>
-          </dl>
-        </div>
-
-        <div className="hero-visual" aria-label="A snapshot of Iftikhar's engineering approach">
-          <div className="visual-toolbar">
-            <span>agent-portal.vue</span>
-            <span className="toolbar-status">production</span>
-          </div>
-          <div className="visual-main">
-            <div className="code-lines" aria-hidden="true">
-              <p>
-                <span>01</span>
-                <em>define</em> workflow
-              </p>
-              <p>
-                <span>02</span>
-                <em>compose</em> reusable modules
-              </p>
-              <p>
-                <span>03</span>
-                <em>connect</em> secure APIs
-              </p>
-              <p>
-                <span>04</span>
-                <em>optimise</em> the experience
-              </p>
-            </div>
-            <div className="system-card">
-              <span className="system-label">System outcome</span>
-              <strong>Clear journeys.</strong>
-              <strong>Reliable data.</strong>
-              <strong>Maintainable code.</strong>
-            </div>
-          </div>
-          <div className="visual-footer">
-            <span>Vue 3</span>
-            <span>Pinia</span>
-            <span>TypeScript</span>
-            <span>REST</span>
-          </div>
-        </div>
-      </section>
-
-      <section className="signal-strip" aria-label="Professional focus">
-        <p>
-          Built for <strong>real users</strong>
-        </p>
-        <span aria-hidden="true">✦</span>
-        <p>
-          Designed for <strong>complex domains</strong>
-        </p>
-        <span aria-hidden="true">✦</span>
-        <p>
-          Engineered to <strong>scale cleanly</strong>
-        </p>
-      </section>
-
-      <section className="section work-section" id="work">
-        <div className="section-heading">
-          <div>
-            <p className="section-label">Selected work</p>
-            <h2>Products with depth, not just polished screens.</h2>
-          </div>
-          <p>
-            My strongest work sits where business rules, permissions, APIs, and
-            user experience meet.
-          </p>
-        </div>
-
-        <div className="project-list">
-          {projects.map((project) => (
-            <article className="project-card" key={project.title}>
-              <div className="project-aside">
-                <span className="project-number">{project.number}</span>
-                <span>{project.type}</span>
-              </div>
-
-              <div className="project-content">
-                <h3>{project.title}</h3>
-                <p className="project-summary">{project.summary}</p>
-
-                <div className="project-details">
-                  <div>
-                    <h4>My contribution</h4>
-                    <p>{project.contribution}</p>
+          <div className="project-list">
+            {projects.map((project, index) => (
+              <article className="project-card" key={project.title}>
+                <a
+                  className={`project-cover cover-${index}`}
+                  href={project.href}
+                  target="_blank"
+                  rel="noreferrer"
+                  aria-label={`View ${project.title}`}
+                >
+                  <span className="cover-category">{project.type}</span>
+                  <div className="cover-title" data-reveal>
+                    <Star />
+                    <span>
+                      {
+                        ["Lumora", "Jubilee", "Techni-K", "Simi", "Do Buy"][
+                          index
+                        ]
+                      }
+                      <small>
+                        {
+                          [
+                            "A modern shopping experience",
+                            "Insurance, connected.",
+                            "Learning without limits.",
+                            "Digital screens. Smarter campaigns.",
+                            "Delivery operations, simplified.",
+                          ][index]
+                        }
+                      </small>
+                    </span>
                   </div>
-                  <div>
-                    <h4>What I delivered</h4>
+                  <span className="cover-footer">
+                    {project.stack[0]}
+                    <span>View project</span>
+                  </span>
+                </a>
+                <div className="project-copy" data-reveal>
+                  <h3>
+                    <a href={project.href} target="_blank" rel="noreferrer">
+                      {project.title}
+                    </a>
+                  </h3>
+                  <p>{project.summary}</p>
+                  <details>
+                    <summary>My contribution & delivery</summary>
+                    <p>{project.contribution}</p>
                     <ul>
-                      {project.highlights.map((highlight) => (
-                        <li key={highlight}>{highlight}</li>
+                      {project.highlights.map((item) => (
+                        <li key={item}>{item}</li>
                       ))}
                     </ul>
-                  </div>
-                </div>
-
-                <div className="project-footer">
-                  <ul className="tag-list" aria-label={`${project.title} technology stack`}>
+                  </details>
+                  <ul
+                    className="tag-list"
+                    aria-label={`${project.title} technology stack`}
+                  >
                     {project.stack.map((technology) => (
                       <li key={technology}>{technology}</li>
                     ))}
                   </ul>
-                  <a href={project.href} target="_blank" rel="noreferrer">
-                    View product <span aria-hidden="true">↗︎</span>
-                  </a>
                 </div>
-              </div>
-            </article>
-          ))}
-        </div>
-      </section>
-
-      <section className="section experience-section" id="experience">
-        <div className="section-heading">
-          <div>
-            <p className="section-label">Experience</p>
-            <h2>A career built around useful products.</h2>
+              </article>
+            ))}
           </div>
-          <p>
-            Frontend engineering across insurance, digital advertising, learning
-            platforms, and enterprise delivery operations in Lahore, Pakistan.
+        </section>
+        <section className="section experience-section" id="experience">
+          <div className="section-heading" data-reveal>
+            <p className="section-label">Work experience</p>
+            <h2>
+              Built with teams.
+              <br />
+              <span>Made for people.</span>
+            </h2>
+            <p>
+              Frontend engineering across insurance, digital advertising,
+              learning platforms, and delivery operations.
+            </p>
+          </div>
+          <div className="timeline">
+            {experience.map((item) => (
+              <article className="timeline-item" key={item.company} data-reveal>
+                <p className="timeline-period">{item.period}</p>
+                <div>
+                  <h3>{item.company}</h3>
+                  <p className="timeline-role">
+                    {item.role} · Lahore, Pakistan
+                  </p>
+                </div>
+                <p className="timeline-detail">{item.detail}</p>
+              </article>
+            ))}
+          </div>
+        </section>
+        <section className="section skills-section" id="skills">
+          <div className="section-heading" data-reveal>
+            <p className="section-label">Technical toolkit</p>
+            <h2>
+              Modern tools.
+              <br />
+              <span>Solid fundamentals.</span>
+            </h2>
+          </div>
+          <div className="skills-grid">
+            {skillGroups.map((group) => (
+              <article key={group.title} data-reveal>
+                <h3>{group.title}</h3>
+                <ul>
+                  {group.skills.map((skill) => (
+                    <li key={skill}>{skill}</li>
+                  ))}
+                </ul>
+              </article>
+            ))}
+          </div>
+        </section>
+        <section className="section credentials-section">
+          <div className="education-card" data-reveal>
+            <Star />
+            <p className="section-label">Education</p>
+            <h2>
+              BSc Software
+              <br />
+              Engineering
+            </h2>
+            <p>
+              University of Gujrat
+              <br />
+              August 2016 – June 2020
+            </p>
+          </div>
+          <div className="certification-card" data-reveal>
+            <p className="section-label">Always learning</p>
+            <h2>Certifications</h2>
+            <ul>
+              <li>
+                <span>2026</span>
+                <a
+                  href="https://www.udemy.com/certificate/UC-3773ac8d-c6ed-4550-96a4-b8f4aaabefc1/"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  React – The Complete Guide (incl. Next.js, Redux)
+                </a>
+              </li>
+              <li>
+                <span>2026</span>
+                <a
+                  href="https://www.hackerrank.com/certificates/566dea660dc9"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  JavaScript (Basic) Certificate · HackerRank
+                </a>
+              </li>
+              <li>
+                <span>2025</span>JavaScript: Scope & Closures
+              </li>
+              <li>
+                <span>2025</span>Node.js Essential Training
+              </li>
+              <li>
+                <span>2023</span>Vue.js 3 Essential Training
+              </li>
+              <li>
+                <span>2023</span>Introduction to Front-End Development · Meta
+              </li>
+            </ul>
+          </div>
+        </section>
+        <section className="contact-section" id="contact">
+          <Star className="contact-star" />
+          <p className="section-label" data-reveal>
+            Have something in mind?
           </p>
-        </div>
-
-        <div className="timeline">
-          {experience.map((item) => (
-            <article className="timeline-item" key={item.company}>
-              <p className="timeline-period">{item.period}</p>
-              <div>
-                <h3>{item.company}</h3>
-                <p className="timeline-role">{item.role}</p>
-              </div>
-              <p className="timeline-detail">{item.detail}</p>
-            </article>
-          ))}
-        </div>
-      </section>
-
-      <section className="section about-section" id="about">
-        <div className="about-lead">
-          <p className="section-label">Profile</p>
-          <h2>
-            I care about the whole journey—from requirement to reliable release.
+          <h2 data-reveal>
+            Let’s build
+            <br />
+            <em>something great.</em>
           </h2>
-          <p>
-            I bring professional React and Vue.js experience to component-based
-            applications, REST API integration, authentication, and frontend
-            performance optimisation. My React toolkit includes Hooks, React
-            Router, Redux Toolkit, Thunk/Saga, Firebase, Next.js, and testing.
-            I work closely with product, design, QA, and backend teams to deliver
-            maintainable interfaces in Agile environments.
+          <p data-reveal>
+            Available immediately for React and Vue frontend roles,
+            <br />
+            product teams, and focused contract work.
           </p>
-        </div>
-
-        <div className="capability-list">
-          {capabilities.map((capability, index) => (
-            <article key={capability.title}>
-              <span>0{index + 1}</span>
-              <div>
-                <h3>{capability.title}</h3>
-                <p>{capability.text}</p>
-              </div>
-            </article>
-          ))}
-        </div>
-      </section>
-
-      <section className="section skills-section" id="skills">
-        <div className="skills-heading">
-          <p className="section-label">Technical toolkit</p>
-          <h2>React and Vue. Built on frontend fundamentals.</h2>
-        </div>
-
-        <div className="skills-grid">
-          {skillGroups.map((group) => (
-            <div key={group.title}>
-              <h3>{group.title}</h3>
-              <ul>
-                {group.skills.map((skill) => (
-                  <li key={skill}>{skill}</li>
-                ))}
-              </ul>
-            </div>
-          ))}
-        </div>
-      </section>
-
-      <section className="section credentials-section">
-        <div className="education-card">
-          <p className="section-label">Education</p>
-          <h2>BSc Software Engineering</h2>
-          <p>University of Gujrat · 2016—2020</p>
-        </div>
-
-        <div className="certification-card">
-          <p className="section-label">Selected certifications</p>
-          <ul>
-            <li>
-              <span>2026</span> React – The Complete Guide (incl. Next.js, Redux) · Udemy
-            </li>
-            <li>
-              <span>2026</span> JavaScript (Basic) Certificate · HackerRank
-            </li>
-            <li>
-              <span>2025</span> JavaScript: Scope and Closures
-            </li>
-            <li>
-              <span>2025</span> Node.js Essential Training
-            </li>
-            <li>
-              <span>2023</span> Vue.js 3 Essential Training
-            </li>
-            <li>
-              <span>2023</span> Meta Front-End Development
-            </li>
-          </ul>
-        </div>
-      </section>
-
-      <section className="contact-section" id="contact">
-        <p className="section-label">Let’s build something useful</p>
-        <h2>Need a frontend engineer for React or Vue.js products?</h2>
-        <p>
-          I’m available immediately for frontend roles, product teams, and
-          focused contract work—remote or in Lahore.
-        </p>
-        <div className="contact-actions">
-          <a className="button button-dark" href={`mailto:${EMAIL}`}>
-            {EMAIL} <span aria-hidden="true">↗︎</span>
-          </a>
           <a
-            className="text-link"
-            href={LINKEDIN_URL}
-            target="_blank"
-            rel="noreferrer"
+            className="button button-light"
+            href={`mailto:${EMAIL}`}
+            data-reveal
           >
-            LinkedIn <span aria-hidden="true">↗︎</span>
+            Start a conversation
           </a>
-          <a
-            className="text-link"
-            href={GITHUB_URL}
-            target="_blank"
-            rel="noreferrer"
-          >
-            GitHub <span aria-hidden="true">↗︎</span>
-          </a>
-        </div>
-      </section>
-
+        </section>
+      </main>
       <footer>
-        <a className="brand footer-brand" href="#top">
-          <span className="brand-mark">IA</span>
-          <span className="brand-copy">
-            <strong>Iftikhar Ahmad</strong>
-            <span>Frontend Engineer · Lahore, Pakistan</span>
-          </span>
+        <a className="brand" href="#top">
+          <Star />
+          <span>Iftikhar.</span>
         </a>
-        <p>Designed around real work, not buzzwords.</p>
-        <a href="#top">
-          Back to top <span aria-hidden="true">↑</span>
-        </a>
+        <div className="footer-links">
+          <a href={`mailto:${EMAIL}`}>Email</a>
+          <a href={LINKEDIN_URL} target="_blank" rel="noreferrer">
+            LinkedIn
+          </a>
+          <a href={GITHUB_URL} target="_blank" rel="noreferrer">
+            GitHub
+          </a>
+        </div>
+        <p>Frontend Engineer · Lahore, Pakistan</p>
+        <a href="#top">Back to top</a>
       </footer>
-    </main>
+    </PortfolioMotion>
   );
 }
